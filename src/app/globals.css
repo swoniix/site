@@ -1,26 +1,57 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+.header {
+  height: 100px;
+  border-bottom: 3px solid black;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 70px;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.menu {
+  display: flex;
+  gap: 30px;
+}
+
+.menu a {
+  color: black;
+  text-decoration: none;
+  border: 2px solid black;
+  padding: 10px 25px;
+  font-size: 18px;
+}
+
+/* Общий стиль страницы */
+.content {
+  display: flex;
+  align-items: center;
+  gap: 100px;
+  padding: 100px 80px;
+}
+
+.box {
+  width: 420px;
+  height: 280px;
+  border: 3px solid black;
+}
+
+.text h1 {
+  font-size: 48px;
+  margin: 0 0 20px;
+}
+
+.text p {
+  font-size: 24px;
 }
